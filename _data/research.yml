@@ -217,7 +217,7 @@ directions:
             note: "Semantic Role Labeling: A Systematical Survey."
       - title: Multimodal Reasoning
         label: Reasoning
-        link: #
+        link: https://mm-reason.github.io/
         description: "Line of work around multimodal chain-of-thought reasoning and other projects that connect perception with higher-level cognition."
         media:
           type: image
@@ -228,7 +228,7 @@ directions:
             link: https://haofei.vip/VoT/
             note: "A video reasoning framework that extends chain-of-thought into temporal visual space."
           - name: MCoT Survey
-            link: https://github.com/yaotingwangofficial/Awesome-MCoT
+            link: https://github.com/MM-Reason/Awesome-MCoT
             note: "A systematic survey of multimodal chain-of-thought reasoning."
       - title: Video Generation Lab
         label: Generation
