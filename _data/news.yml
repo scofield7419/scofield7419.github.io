@@ -13,7 +13,7 @@
   headline: "We are co-organizing the [**1st Neuro-Symbolic AI in Large Foundation Models (NeSy—FM 2027) Workshop**](https://llm-symbol.github.io/NeSy-FM-AAAI2027/) at [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/). **Call for Papers, welcome submissions!**"
 
 - date: 30 Sep 2026
-  headline: "We are excited to release [**Omni-IO Skills**](https://github.com/any2any-mllm/Omni-IO-Skill), a plug-and-play skill set and MCP runtime for understanding, creating, and coordinating images, video, audio, documents, 3D assets, code, and web content. 🚀 Skill and codes are publicly available! Check the [**Paper**](https://arxiv.org/abs/2609.31847) and [**Repo**](https://github.com/any2any-mllm/Omni-IO-Skill)."
+  headline: "We are excited to release [**Omni-IO Skills**](https://github.com/Omni-Verses/Omni-IO-Skill), a plug-and-play skill set and MCP runtime for understanding, creating, and coordinating images, video, audio, documents, 3D assets, code, and web content. 🚀 Skill and codes are publicly available! Check the [**Paper**](https://arxiv.org/abs/2609.31847) and [**Repo**](https://github.com/Omni-Verses/Omni-IO-Skill)."
 
 - date: 27 Aug 2026
   headline: "We are excited to release [**UrbanGround**](https://urbanground.github.io/), a real-scale urban sandbox that turns territory-wide 3D geospatial data of Hong Kong into a continuously rendered and physically grounded environment for multimodal agents. Our [**code, resources and demo**](https://urbanground.github.io/) are all open; check the [**Paper**](https://arxiv.org/abs/2608.27456)"
@@ -53,7 +53,7 @@
   headline: "One paper about [**Video Hallucination (Dr.V)**](https://arxiv.org/abs/2509.11866) is accepted by International Journal of Computer Vision (IJCV)!"
 
 - date: 21 Feb 2026
-  headline: "Four papers are accepted by CVPR 2026, 1) [**SAMTok**](https://zhouyiks.github.io/projects/SAMTok/), 2) [**Unified Large Vision Model++**](https://arxiv.org/abs/2603.03564), 3) [**Any-to-Any Multimodal Benchmark**](https://any2any-mllm.github.io/unim/) and 4) [**Spatial Causal Reasoning**](https://guangstrip.github.io/SCP-Bench/). Congrats to all my co-authors!"
+  headline: "Four papers are accepted by CVPR 2026, 1) [**SAMTok**](https://zhouyiks.github.io/projects/SAMTok/), 2) [**Unified Large Vision Model++**](https://arxiv.org/abs/2603.03564), 3) [**Any-to-Any Multimodal Benchmark**](https://any2any-verse.github.io/unim/) and 4) [**Spatial Causal Reasoning**](https://guangstrip.github.io/SCP-Bench/). Congrats to all my co-authors!"
 
 - date: 26 Jan 2026
   headline: "Five papers are accepted by ICLR 2026, 1) [**JavisDiT++**](https://javisverse.github.io/JavisDiT2-page/), 2) [**JavisDiT**](https://javisverse.github.io/JavisDiT-page/), 3) [**LogicReward**](https://llm-symbol.github.io/LogicReward/) 4) [**Interleaved Reasoning**](#) and 5) [**Cognitive Emotion Reasoning**](https://hitemotion.github.io/). Congrats to all my co-authors!"

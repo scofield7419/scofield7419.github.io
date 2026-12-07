@@ -35,10 +35,10 @@ directions:
     title: Large Multimodal Foundation Models and Agentic Systems
     summary: "Unified and advanced multimodal foundational systems (LLMs and agents) that coordinate perception, reasoning, generation, and interaction across modalities. Below, I highlight several representative research series that define this direction."
     cards:
-      - title: Any-to-Any/Omni MLFMs
+      - title: Any-to-Any MLFMs
         label: Foundation Model
-        link: https://any2any-mllm.github.io/
-        description: "Unified any-to-any/omni multimodal large foundation models (MLFMs) that move beyond perception-only systems toward fully interleaved multimodal input-output intelligence."
+        link: https://any2any-verse.github.io/
+        description: "Unified any-to-any multimodal large foundation models (MLFMs) that understand, reason over, and generate arbitrary combinations of modalities, moving beyond perception-only systems toward fully interleaved multimodal input-output intelligence."
         media:
           type: image
           src: /images/projpic/A2A/teaser3.png
@@ -48,17 +48,32 @@ directions:
             link: https://next-gpt.github.io/
             note: "The first unified any-to-any multimodal LLM."
           - name: "UniM"
-            link: https://any2any-mllm.github.io/unim
+            link: https://any2any-verse.github.io/unim
             note: "A benchmark for interleaved any-to-any multimodal understanding and generation."
-          - name: "Omni-IO Skills"
-            link: https://github.com/any2any-mllm/Omni-IO-Skill
-            note: "A plug-and-play skill set and MCP runtime for understanding, creating, and coordinating images, video, audio, documents, 3D assets, code, and web content."
           - name: "Any2Any Workshop"
-            link: https://any2any-mllm.github.io/workshop-cvpr26/
+            link: https://any2any-verse.github.io/workshop-cvpr26/
             note: "The first workshop for this series."
           - name: "Awesome Any2Any"
-            link: https://github.com/any2any-mllm/awesome-any2any
+            link: https://github.com/Any2Any-Verse/awesome-any2any
             note: "A collection of resources on Github: paper, datasets and tools."
+      - title: Omni MLFMs
+        label: Omni Intelligence
+        link: https://omni-verses.github.io/
+        description: "Omni-modal large foundation models (MLFMs) and agents that take in any and all modalities on the input side, from text, vision, and audio to documents, 3D, and sensor signals, and jointly understand and reason over them."
+        media:
+          type: image
+          src: /images/projpic/omni/omni-card.jpg
+          fit: cover
+        works:
+          - name: "Omni-IO Skills"
+            link: https://github.com/Omni-Verses/Omni-IO-Skill
+            note: "A plug-and-play skill set and MCP runtime for understanding, creating, and coordinating images, video, audio, documents, 3D assets, code, and web content."
+          - name: "Omni-Agent"
+            link: https://omni-verses.github.io/#agents
+            note: "An agent with open senses that connects to arbitrary signals, files, streams, and devices, and perceives them continuously (in progress)."
+          - name: "Awesome Omni"
+            link: https://github.com/Omni-Verses/awesome-omni
+            note: "A curated collection of omni-modal papers, datasets, benchmarks, and tools (coming soon)."
       - title: Unified Vision LLMs
         label: Vision Intelligence
         link: https://vitron-llm.github.io/

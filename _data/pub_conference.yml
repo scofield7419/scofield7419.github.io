@@ -143,7 +143,7 @@
   authors: Yanlin Li, Minghui Guo, Kaiwen Zhang, Shize Zhang, Yiran Zhao, Haodong Li, Congyue Zhou, Weijie Zheng, Yushen Yan, Shengqiong Wu, Wei Ji, Lei Cui, Furu Wei, <strong>Hao Fei<sup>*</sup></strong>, Mong-Li Lee, Wynne Hsu
   link:
     paper: https://arxiv.org/abs/2603.05075
-    code: https://any2any-mllm.github.io/unim/
+    code: https://any2any-verse.github.io/unim/
 
 
 - title: "SCP: Spatial Causal Prediction in Video"
