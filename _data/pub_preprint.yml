@@ -1,4 +1,20 @@
 
+- title: "What Do Foundation Models Know About Physics?"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Meng Wang, Mingyang Bao, Xiangtai Li, Shengqiong Wu, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2612.08881
+
+- title: "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Pengcheng Zhou, Xuanyu Liu, Yanchen Yin, Tianjie Ju, Bobo Li, Shengqiong Wu, <strong>Hao Fei</strong>, Mong-Li Lee, Wynne Hsu
+  link:
+    paper: https://arxiv.org/abs/2611.17267
+
 - title: "From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence"
   venue:
     name: arXiv
@@ -8,6 +24,24 @@
     paper: https://arxiv.org/abs/2611.05376
     code: https://cognitive-symbiont.github.io/
     
+- title: "ACTOR: Action-Centered Temporal Organization for Literary Role-Playing Agents"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Yuxiang Gao, Tianjie Ju, Zheng Wu, Zongru Wu, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2611.03184
+    code: https://github.com/SilentStar233/ACTOR
+
+- title: "Flide: Accelerating Decision Inference with Exact State Forking"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Bobo Li, Jiajia Song, <strong>Hao Fei</strong>, Wynne Hsu, Mong-Li Lee
+  link:
+    paper: https://arxiv.org/abs/2610.42148
+    code: https://flide.org
+
 - title: "VitronEdit: Universal Visual Editing across Images, Videos, and 3D Scenes"
   venue:
     name: arXiv
@@ -117,16 +151,6 @@
     paper: https://arxiv.org/abs/2511.08521
     code: https://univa.online/
 
-
-
-- title: "Any2Caption: Interpreting Any Condition to Caption for Controllable Video Generation"
-  venue:
-    name: arXiv
-  year: 2025
-  authors: Shengqiong Wu, Weicai Ye, Jiahao Wang, Quande Liu, Xintao Wang, Pengfei Wan, Di Zhang, Kun Gai, Shuicheng Yan, <strong>Hao Fei</strong>, Tat-Seng Chua
-  link:
-    paper: https://arxiv.org/abs/2503.24379
-    code: https://sqwu.top/Any2Cap/
 
 
 - title: "Investigating the Adaptive Robustness with Knowledge Conflicts in LLM-based Multi-Agent Systems"

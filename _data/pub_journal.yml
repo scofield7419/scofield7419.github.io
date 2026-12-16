@@ -1,4 +1,14 @@
 
+- title: "Any2Caption: Interpreting Any Condition to Caption for Controllable Video Generation"
+  venue:
+    full: International Journal of Computer Vision
+    short: IJCV
+  year: 2026
+  authors: Shengqiong Wu, Weicai Ye, Jiahao Wang, Quande Liu, Xintao Wang, Pengfei Wan, Di Zhang, Kun Gai, Shuicheng Yan, <strong>Hao Fei</strong>, Tat-Seng Chua
+  link:
+    paper: https://arxiv.org/abs/2503.24379
+    code: https://sqwu.top/Any2Cap/
+
 - title: "Enhancing Weakly Correlated Multimodal Sentiment Analysis With Meta-Knowledge"
   venue:
     full: IEEE Transactions on Affective Computing
