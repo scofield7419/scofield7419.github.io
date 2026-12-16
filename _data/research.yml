@@ -38,7 +38,7 @@ directions:
         description: "Unified any-to-any multimodal large foundation models (MLFMs) that understand, reason over, and generate arbitrary combinations of modalities, moving beyond perception-only systems toward fully interleaved multimodal input-output intelligence."
         media:
           type: image
-          src: /images/projpic/A2A/teaser3.png
+          src: /images/projpic/A2A/card-v2.jpg
           fit: cover
         works:
           - name: NExT-GPT
@@ -59,7 +59,7 @@ directions:
         description: "Omni-modal large foundation models (MLFMs) and agents that take in any and all modalities on the input side, from text, vision, and audio to documents, 3D, and sensor signals, and jointly understand and reason over them."
         media:
           type: image
-          src: /images/projpic/omni/omni-card.jpg
+          src: /images/projpic/omni/card-v2.jpg
           fit: cover
         works:
           - name: "Omni-IO Skills"
@@ -103,7 +103,7 @@ directions:
         description: "An open-source universe of universal video agents and reusable skills that unify video understanding, editing, tracking, planning, and creation in automated agentic workflows."
         media:
           type: image 
-          src: /images/projpic/univa/univa-teaser.png
+          src: /images/projpic/univa/card-v2.jpg
           fit: cover
         works:
           - name: UniVA
@@ -118,7 +118,7 @@ directions:
         description: "A research line on building multimodal generalist AI unifies modalities, tasks, paradigms, enabling synergistic perception, reasoning, and generation."
         media:
           type: image
-          src: /images/projpic/path2generalist/path2generalist.png
+          src: /images/projpic/path2generalist/card-v2.jpg
           fit: cover
         works:
           - name: "General-level&General-Bench"
@@ -145,7 +145,7 @@ directions:
         description: "Large generative foundation models for synchronized/joint audio-video generation."
         media:
           type: image
-          src: /images/projpic/javisverse/javisverse.png
+          src: /images/projpic/javisverse/card-v2.jpg
           fit: cover
         works:
           - name: Javis-DiT
@@ -169,7 +169,7 @@ directions:
         description: "Scene graphs provide structured representations enabling multimodal reasoning, generation, controllability, explainability, and generalization across modalities."
         media:
           type: image
-          src: /images/projpic/scene-graph/scene-graph2.png
+          src: /images/projpic/scene-graph/card-v2.jpg
           fit: cover
         works:
           - name: Universal Scene Graph
@@ -196,7 +196,7 @@ directions:
         description: "Unify entity, relation, and event extraction across text, images, speech, and video into one structure-aware formulation that grounds every extracted fact in its multimodal evidence."
         media:
           type: image
-          src: /images/projpic/uni-ie/uni-ie-idea.png
+          src: /images/projpic/uni-ie/card-v2.jpg
           fit: cover
         works:
           - name: LasUIE
@@ -223,7 +223,7 @@ directions:
         description: "Line of work around multimodal chain-of-thought reasoning and other projects that connect perception with higher-level cognition."
         media:
           type: image
-          src: /images/projpic/mm-reason/mm-reason2.png
+          src: /images/projpic/mm-reason/card-v2.jpg
           fit: cover
         works:
           - name: Video-of-Thought
@@ -266,7 +266,7 @@ directions:
         description: "Foundation models that understand, predict, and generate the physical world in accordance with physical laws, from probing the physics knowledge of foundation models to physically consistent video generation."
         media:
           type: image
-          src: /images/projpic/physical-agi/physical-card.jpg
+          src: /images/projpic/physical-agi/card-v2.jpg
           fit: cover
         works:
           - name: Physics Probe
@@ -281,7 +281,7 @@ directions:
         description: "Spatial intelligence as a rising AI paradigm: how models represent, perceive, reason about, and generate space across 2D, 3D, 4D, language, and audio, toward world-centered intelligence."
         media:
           type: image
-          src: /images/projpic/spatial-agi/spatial-card.jpg
+          src: /images/projpic/spatial-agi/card-v2.jpg
           fit: cover
         works:
           - name: Spatial Intelligence Handbook
@@ -305,7 +305,7 @@ directions:
         description: "Symbolic structures and logic guide LLM reasoning toward more faithful, controllable, and interpretable decision processes."
         media:
           type: image
-          src: /images/projpic/llm-symbol/neuro-symb2.png
+          src: /images/projpic/llm-symbol/card-v2.jpg
           fit: cover
         works:
           - name: SymbCoT
@@ -335,7 +335,7 @@ directions:
         description: "UniCAE unifies multimodal affective understanding and generation, enabling empathetic AI across language, speech, vision, and 3D."
         media:
           type: image
-          src: /images/projpic/unicae/unicae-idea.png
+          src: /images/projpic/unicae/card-v2.jpg
           fit: cover
         works:
           - name: DiaASQ
@@ -386,7 +386,7 @@ directions:
         description: "Cognition-driven affective computing integrates perception, Theory-of-Mind, and social context and mental state to reason implicit emotions and hidden intentions."
         media:
           type: image
-          src: /images/projpic/cogaffc/cogaffc.png
+          src: /images/projpic/cogaffc/card-v2.jpg
           fit: cover
         works:
           - name: THOR
