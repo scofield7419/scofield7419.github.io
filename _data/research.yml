@@ -424,7 +424,7 @@ directions:
   - id: intelligence-in-action
     kicker: Direction 4
     world: Intelligence in Action
-    title: "Intelligence in Action: AI Scientists and AI-Native Systems"
+    title: "Intelligence in Action"
     summary: "Bring multimodal, physically grounded, and mentally aware intelligence into autonomous systems that act in the real world: AI scientists that carry out scientific discovery end to end, and AI-native operating systems that place intelligence at the core of computing. Below, I highlight several representative research series that define this direction."
     cards:
       - title: AI Scientist & AI for Science
