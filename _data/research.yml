@@ -285,6 +285,15 @@ directions:
           - name: Awesome Spatial Intelligence
             link: https://github.com/spatial-agi/awesome-spatial-intelligence
             note: "A curated reading list organized by the chapters of the handbook."
+          - name: UrbanGround
+            link: https://urbanground.github.io/
+            note: "A real-scale urban sandbox that grounds multimodal agents in territory-wide 3D geospatial data of Hong Kong."
+          - name: Dual Spatial-aware Generation
+            link: https://arxiv.org/abs/2410.15312
+            note: "Synergistic spatial understanding across image-to-text and text-to-image generation (NeurIPS 2024)."
+          - name: 3D Visual Spatial Description
+            link: https://github.com/zhaoyucs/VSD
+            note: "Generating visual spatial descriptions via holistic 3D scene understanding (ACL 2023)."
       - title: Neuro-symbolic Reasoning
         label: Reasoning
         link: https://llm-symbol.github.io/
