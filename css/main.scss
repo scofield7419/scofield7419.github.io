@@ -809,3 +809,5 @@ firstp {
   column-count: auto;
 }
 .research2-mcol { flex: 1 1 0; min-width: 0; }
+.research2-card-grid.is-masonry:before,
+.research2-card-grid.is-masonry:after { display: none; }
