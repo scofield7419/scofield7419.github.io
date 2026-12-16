@@ -94,7 +94,7 @@ directions:
             note: "A unified vision-language model for synergistic visual comprehension and interaction."
       - title: "UniVA-Verse: Universal Video Agents"
         label: Agentic System
-        link: https://github.com/UniVA-Verse
+        link: https://univa-verse.github.io/
         description: "An open-source universe of universal video agents and reusable skills that unify video understanding, editing, tracking, planning, and creation in automated agentic workflows."
         media:
           type: image 
@@ -203,9 +203,6 @@ directions:
           - name: XNLP
             link: https://xnlp.haofei.vip/
             note: "An interactive platform enabling unified structured NLP across tasks with scalable, interpretable single-model interface."
-          - name: SpeechEE
-            link: https://speechee.github.io/
-            note: "Speech-native event extraction benchmark with end-to-end model operating directly on audio."
           - name: XLLM
             link: https://xllms.github.io/
             note: "The 1st workshop on LLMs and structure modeling."
@@ -233,17 +230,17 @@ directions:
       - title: Video Generation Lab
         label: Generation
         link: https://vid-gen.github.io
-        description: "Video generation research embedding multimodal intent, causal reasoning, and physics for high-quality, faithful, physically consistent synthesis, and connecting video generation toward world modeling."
+        description: "High-quality video generation research: interpreting multimodal intent and conditions for controllable synthesis, rethinking generative latent spaces, and evaluating think-with-video reasoning, toward unified video world models."
         media:
           type: image
           src: /images/projpic/vid-gen/vid-gen2.png
           fit: cover
         works:
           - name: Any2Caption
-            link: https://sqwu.top/Any2Cap/
+            link: https://vid-gen.github.io/Any2Cap/
             note: "Dense captioning and interpretation for any-conditioned video generation."
           - name: ReaDe
-            link: https://sqwu.top/ReaDe/
+            link: https://vid-gen.github.io/ReaDe/
             note: "A generation line focused on richer control and reasoning in video synthesis."
           - name: V-RAE
             link: https://v-rae.github.io/
@@ -258,6 +255,36 @@ directions:
           - name: Video World Model Survey
             link: https://vid-gen.github.io/video-world-model-survey
             note: "The first survey of video world models: reading, writing, sharing, and interacting with the world through video."
+      - title: "Physical AGI"
+        label: Physical Intelligence
+        link: https://physical-agi.github.io/
+        description: "Foundation models that understand, predict, and generate the physical world in accordance with physical laws, from probing the physics knowledge of foundation models to physically consistent video generation."
+        media:
+          type: image
+          src: /images/projpic/physical-agi/physical-card.jpg
+          fit: cover
+        works:
+          - name: Physics Probe
+            link: https://physical-agi.github.io/physics-probe/
+            note: "What do foundation models know about physics? A systematic probe of physical knowledge in foundation models."
+          - name: Seeing the Unseen
+            link: https://physical-agi.github.io/seeing_the_unseen/
+            note: "Unified visible-invisible motion guidance for physically consistent video generation."
+      - title: "Spatial Intelligence"
+        label: Spatial Intelligence
+        link: https://spatial-agi.github.io/
+        description: "Spatial intelligence as a rising AI paradigm: how models represent, perceive, reason about, and generate space across 2D, 3D, 4D, language, and audio, toward world-centered intelligence."
+        media:
+          type: image
+          src: /images/projpic/spatial-agi/spatial-card.jpg
+          fit: cover
+        works:
+          - name: Spatial Intelligence Handbook
+            link: https://spatial-agi.github.io/
+            note: "A handbook on the foundations, architectures, methodologies, applications, and challenges of spatial intelligence."
+          - name: Awesome Spatial Intelligence
+            link: https://github.com/spatial-agi/awesome-spatial-intelligence
+            note: "A curated reading list organized by the chapters of the handbook."
       - title: Neuro-symbolic Reasoning
         label: Reasoning
         link: https://llm-symbol.github.io/
