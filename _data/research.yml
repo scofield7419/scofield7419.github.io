@@ -1,15 +1,7 @@
 eyebrow: Research Statement
 title: "Bridging Physical and Mental Worlds toward Human-like Intelligence"
-summary: "Human-like intelligence requires both grounding in the physical world and an understanding of the mental world. My research builds unified multimodal foundation models and agents, uses them to perceive, reason about, and generate the physical world, extends them to affect, cognition, and social behavior, and brings the resulting intelligence into systems that act in the real world."
+summary: "Human-like intelligence requires both grounding in the physical world and an understanding of the mental world. My research builds unified multimodal foundation models and agents, uses them to perceive, reason about, and generate the physical world, and extends them to affect, cognition, and social behavior."
 statement_map:
-  action:
-    label: Intelligence in Action
-    kicker: Direction 4
-    anchor: intelligence-in-action
-    title: AI Scientists and AI-Native Systems
-    description: "Autonomous systems that put this intelligence to work: AI scientists that carry out discovery end to end, and operating systems built around intelligence."
-    tags: [AI scientist, AI for science, AI-native OS]
-    image: /images/statement/action.webp
   worlds:
     - label: Physical World
       kicker: Direction 2

@@ -14,8 +14,6 @@ layout: default
 
       <div class="rs-map">
         {% assign m = research.statement_map %}{% assign w_phys = m.worlds | first %}{% assign w_ment = m.worlds | last %}
-        {% include statement-tile.html tile=m.action kind="wide rs-tile--action" %}
-        <div class="rs-flow" aria-hidden="true"><span></span><span></span></div>
         <div class="rs-pair">
           {% include statement-tile.html tile=w_phys kind="col rs-tile--physical" %}
           <div class="rs-bridge" aria-hidden="true"><span>&harr;</span></div>
