@@ -12,6 +12,7 @@ permalink: /outputs
 
 ### Workshop Organization
 
+- Co-organizing the **2<sup>nd</sup> Cognition-oriented Multimodal Affective and Empathetic Computing [(CogMAEC 2027)](https://cogaffc.github.io/COLING2027/)** Workshop @ [COLING 2027](https://2027.coling-iccl.org/)
 - Co-organizing the **1<sup>st</sup> Neuro-Symbolic AI in Large Foundation Models [(NeSy—FM 2027)](https://llm-symbol.github.io/NeSy-FM-AAAI2027/)** Workshop @ [**AAAI 2027**](https://aaai.org/conference/aaai/aaai-27/)
 - Co-organizing the **2<sup>nd</sup> MLLM for Unified Comprehension and Generation [(MUCG 2026)](https://mllm-mucg.github.io/ECCV2026/)** Workshop @ [ECCV 2026](https://eccv.ecva.net/) 
 - Co-organizing the **1<sup>st</sup> Joint Audio-Video Comprehension and Generation [(JAV-CG 2026)](https://javisverse.github.io/Workshop-MM26/)** Workshop @ [ACM Multimedia 2026](https://2026.acmmm.org/) 
