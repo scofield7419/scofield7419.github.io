@@ -12,30 +12,17 @@ layout: default
         {% if research.claim %} {{ research.claim }}{% endif %}
       </p>
 
-      <div class="research2-worlds-stack">
-        <div class="row research2-world-row">
-          {% for world in research.worlds %}
-            <div class="col-sm-6 research2-world-col">
-              <div class="research2-world-card">
-                <span class="research2-world-label">{{ world.label }}</span>
-                <h2>{{ world.title }}</h2>
-                <p>{{ world.description }}</p>
-              </div>
-            </div>
-          {% endfor %}
+      <div class="rs-map">
+        {% assign m = research.statement_map %}
+        {% include statement-tile.html tile=m.action kind="wide rs-tile--action" %}
+        <div class="rs-flow" aria-hidden="true"><span></span><span></span></div>
+        <div class="rs-pair">
+          {% include statement-tile.html tile=m.worlds[0] kind="col rs-tile--physical" %}
+          <div class="rs-bridge" aria-hidden="true"><span>&harr;</span></div>
+          {% include statement-tile.html tile=m.worlds[1] kind="col rs-tile--mental" %}
         </div>
-
-        {% if research.foundation_bridge %}
-          <div class="research2-bridge-arrows" aria-hidden="true">
-            <span class="research2-bridge-arrow"></span>
-            <span class="research2-bridge-arrow"></span>
-          </div>
-          <div class="research2-bridge-card">
-            <span class="research2-world-label">{{ research.foundation_bridge.label }}</span>
-            <h2>{{ research.foundation_bridge.title }}</h2>
-            <p>{{ research.foundation_bridge.description }}</p>
-          </div>
-        {% endif %}
+        <div class="rs-flow" aria-hidden="true"><span></span><span></span></div>
+        {% include statement-tile.html tile=m.foundation kind="wide rs-tile--foundation" %}
       </div>
     </section>
 

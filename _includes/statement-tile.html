@@ -1,0 +1,13 @@
+{% assign t = include.tile %}
+<a class="rs-tile rs-tile--{{ include.kind }}" href="#{{ t.anchor }}">
+  <span class="rs-media"><img src="{{ t.image | relative_url }}" alt="" loading="eager"></span>
+  <span class="rs-body">
+    <span class="rs-head">
+      <span class="research2-world-label">{{ t.label }}</span>
+      <span class="rs-kicker">{{ t.kicker }} <span aria-hidden="true">&darr;</span></span>
+    </span>
+    <span class="rs-title">{{ t.title }}</span>
+    <span class="rs-desc">{{ t.description }}</span>
+    <span class="rs-tags">{% for tag in t.tags %}<span>{{ tag }}</span>{% endfor %}</span>
+  </span>
+</a>

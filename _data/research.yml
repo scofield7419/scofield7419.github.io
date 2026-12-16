@@ -1,33 +1,38 @@
 eyebrow: Research Statement
 title: "Bridging Physical and Mental Worlds toward Human-like Intelligence"
-summary: "Future human-level AI should bridge physical-world grounding with mental-world intelligence, combining unified
-     multimodal capability with cognition, affection, mind, behavior, and social understanding. 
-     My research aims to build multimodal AI systems that do not only interact with the external 
-    world mechanically, but perceive, reason, generate, and act with increasingly advanced cognitive foundations."
-worlds:
-  - label: Physical World
-    title: Perception, Reasoning, and Generation
-    description: "Build cross-modal/multimodal systems that can understand, reason over, and 
-        generate rich signals across text, speech, audio, image, video, 3D, and 4D settings."
-    points:
-      - Unified multimodal foundation models and agentic systems
-      - Cross-modal comprehension, reasoning, and generation
-      - Video, 4D, and spatiotemporal world modeling
-  - label: Mental World
-    title: Mind, Cognitive, and Social Modeling
-    description: "Move AI beyond mechanical interaction by modeling cognition, mind, emotion, 
-        empathy, mental behavior, and collective intelligence."
-    points:
-      - Emotion, empathy, and human-centric interaction
-      - Cognitive and mental-state modeling
-      - Behavior, social norms, and group intelligence
-foundation_bridge:
-  label: Foundation Model
-  title: Foundation Multimodal LLMs and Generalists
-  description: "A unified multimodal foundation model serves as the common substrate that supports 
-      both physical-world grounding and mental-world intelligence, enabling generalist perception, 
-      reasoning, generation, interaction, and agentic coordination across diverse modalities, paradigm 
-      and tasks."
+summary: "Human-like intelligence requires both grounding in the physical world and an understanding of the mental world. My research builds unified multimodal foundation models and agents, uses them to perceive, reason about, and generate the physical world, extends them to affect, cognition, and social behavior, and brings the resulting intelligence into systems that act in the real world."
+statement_map:
+  action:
+    label: Intelligence in Action
+    kicker: Direction 4
+    anchor: intelligence-in-action
+    title: AI Scientists and AI-Native Systems
+    description: "Autonomous systems that put this intelligence to work: AI scientists that carry out discovery end to end, and operating systems built around intelligence."
+    tags: [AI scientist, AI for science, AI-native OS]
+    image: /images/statement/action.webp
+  worlds:
+    - label: Physical World
+      kicker: Direction 2
+      anchor: cross-modal-modeling
+      title: Perception, Reasoning, and Generation
+      description: "Understand, reason over, and generate the physical world across text, speech, audio, image, video, 3D, and 4D."
+      tags: [Audio-video, Video generation, Scene graphs, Spatial, Physical]
+      image: /images/statement/physical.webp
+    - label: Mental World
+      kicker: Direction 3
+      anchor: mental-world-modeling
+      title: Affect, Cognition, and Social Intelligence
+      description: "Model what cannot be observed directly: emotion, empathy, intention, mental states, and social behavior."
+      tags: [Affective computing, Theory of mind, Social cognition, Human-centric agents]
+      image: /images/statement/mental.webp
+  foundation:
+    label: Foundation
+    kicker: Direction 1
+    anchor: multimodal-foundation
+    title: Multimodal Foundation Models and Agents
+    description: "A unified substrate that perceives, reasons, generates, and acts across modalities, tasks, and paradigms, shared by both worlds."
+    tags: [Any-to-any, Omni-modal, World model, Unified vision, Video agents, Generalist]
+    image: /images/statement/foundation.webp
 directions:
   - id: multimodal-foundation
     kicker: Direction 1
@@ -74,6 +79,14 @@ directions:
           - name: "Awesome Omni"
             link: https://github.com/Omni-Verses/awesome-omni
             note: "A curated collection of omni-modal papers, datasets, benchmarks, and tools (coming soon)."
+      - title: Omni World Model
+        label: World Model
+        link: https://omni-world-model.github.io/
+        description: "One foundation model that perceives the world through every modality, keeps a persistent internal world state, and predicts, simulates, and acts on how that world evolves over time."
+        media:
+          type: image
+          src: /images/projpic/omni-world-model/owm-card.jpg
+          fit: cover
       - title: Unified Vision LLMs
         label: Vision Intelligence
         link: https://vitron-llm.github.io/
@@ -318,25 +331,6 @@ directions:
           - name: NeSy-FM Workshop
             link: https://llm-symbol.github.io/NeSy-FM-AAAI2027/
             note: "The 1st Workshop on Neuro-Symbolic AI in Large Foundation Models at AAAI 2027."
-      - title: AI Scientist & AI for Science
-        label: AI for Science
-        link: https://omni-scientist.github.io/
-        description: "AI Scientist and AI-for-Science systems that integrate multimodal understanding, reasoning, experimentation, and discovery across disciplines including bioinformatics, chemistry, materials science, and beyond."
-        media:
-          type: image
-          src: /images/projpic/omni-scientist/OmniScientist-fig.png
-          fit: cover
-        works:
-          - name: OmniScientist
-            link: https://omni-scientist.github.io/
-            note: "The first Omni-Modal Omni-Discipline AI Scientist for end-to-end system spanning scientific ideation, experimentation, analysis, and writing."
-            # resources:
-              # - name: Demo Page
-              #   link: https://omni-scientist.github.io/
-              # - name: Paper
-              #   link: https://arxiv.org/abs/2608.13558
-              # - name: Code
-              #   link: https://omni-scientist.github.io/
   - id: mental-world-modeling
     kicker: Direction 3
     world: Mental World
@@ -435,3 +429,36 @@ directions:
           - name: Cognitive Symbionts
             link: https://cognitive-symbiont.github.io/
             note: "A perspective paper on moving from autonomous agents to cognitive symbionts toward AI-Augmented Human Intelligence."
+  - id: intelligence-in-action
+    kicker: Direction 4
+    world: Intelligence in Action
+    title: "Intelligence in Action: AI Scientists and AI-Native Systems"
+    summary: "Bring multimodal, physically grounded, and mentally aware intelligence into autonomous systems that act in the real world: AI scientists that carry out scientific discovery end to end, and AI-native operating systems that place intelligence at the core of computing. Below, I highlight several representative research series that define this direction."
+    cards:
+      - title: AI Scientist & AI for Science
+        label: AI for Science
+        link: https://omni-scientist.github.io/
+        description: "AI Scientist and AI-for-Science systems that integrate multimodal understanding, reasoning, experimentation, and discovery across disciplines including bioinformatics, chemistry, materials science, and beyond."
+        media:
+          type: image
+          src: /images/projpic/omni-scientist/OmniScientist-fig.png
+          fit: cover
+        works:
+          - name: OmniScientist
+            link: https://omni-scientist.github.io/
+            note: "The first Omni-Modal Omni-Discipline AI Scientist for end-to-end system spanning scientific ideation, experimentation, analysis, and writing."
+            # resources:
+              # - name: Demo Page
+              #   link: https://omni-scientist.github.io/
+              # - name: Paper
+              #   link: https://arxiv.org/abs/2608.13558
+              # - name: Code
+              #   link: https://omni-scientist.github.io/
+      - title: AI-Native OS
+        label: AI-Native Systems
+        link: https://native-aios.github.io/
+        description: "An operating system built around intelligence rather than with an assistant on top: an agent kernel that understands intent, keeps memory and context, and orchestrates tools, apps, and devices under human control."
+        media:
+          type: image
+          src: /images/projpic/native-aios/aios-card.jpg
+          fit: cover
