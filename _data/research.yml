@@ -323,6 +323,9 @@ directions:
           - name: NeSy-FM Workshop
             link: https://llm-symbol.github.io/NeSy-FM-AAAI2027/
             note: "The 1st Workshop on Neuro-Symbolic AI in Large Foundation Models at AAAI 2027."
+          - name: Awesome Neuro-Symbolic
+            link: https://github.com/LLM-Symbol/Awesome-Neuro-Symbolic
+            note: "A curated reading list on neuro-symbolic AI with foundation models, organized by our forthcoming book."
   - id: mental-world-modeling
     kicker: Direction 3
     world: Mental World
