@@ -343,6 +343,14 @@ directions:
     title: "Mental-World Modeling: Affect, Cognition, Behavior, and Social Intelligence"
     summary: "Model how AI individuals can feel, infer, empathize, and behave with richer cognitive and social awareness rather than interacting with the world in a purely mechanical manner. Below, I highlight several representative research series that define this direction."
     cards:
+      - title: Human-Centric Agents
+        label: Human-Centric AI
+        link: https://human-centric-agent.github.io/
+        description: "AI agents built around people: understanding how they think, feel and work, fitting their habits and workflows, acting under their control, and growing with them over time, so that more capable agents fit more closely into how people actually live and work."
+        media:
+          type: image
+          src: /images/projpic/human-centric-agent/hca-card.jpg
+          fit: cover
       - title: Unified Cross-modal Affective & Empathetic Computing
         label: Affective Computing
         link: https://unicae.github.io/
@@ -360,7 +368,7 @@ directions:
             note: "The first benchmark of Multimodal Conversational Aspect-based Sentiment Quadruple Analysis."
           - name: EmpathyEar
             link: https://github.com/scofield7419/EmpathyEar
-            note: An open multimodal empathetic chatbot that turns text-only ERG into embodied avatar interaction."
+            note: "An open multimodal empathetic chatbot that turns text-only ERG into embodied avatar interaction."
           - name: MERG
             link: https://avamerg.github.io/
             note: "The first benchmark for multimodal empathetic response generation."
