@@ -800,3 +800,12 @@ firstp {
   .rs-flow span:last-child { display: none; }
   .rs-title { font-size: 19px; }
 }
+
+/* JS masonry: row-major order, two balanced columns */
+.research2-card-grid.is-masonry {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  column-count: auto;
+}
+.research2-mcol { flex: 1 1 0; min-width: 0; }
