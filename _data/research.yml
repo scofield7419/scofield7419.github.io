@@ -188,7 +188,7 @@ directions:
       - title: Unified Multimodal Information Extraction
         label: Information Extraction
         link: https://uni-ie.github.io
-        description: "A flexible line of work around multimodal chain-of-thought reasoning and other projects that connect perception with higher-level cognition."
+        description: "Unify entity, relation, and event extraction across text, images, speech, and video into one structure-aware formulation that grounds every extracted fact in its multimodal evidence."
         media:
           type: image
           src: /images/projpic/uni-ie/uni-ie-idea.png
