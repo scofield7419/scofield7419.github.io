@@ -432,7 +432,7 @@ directions:
     cards:
       - title: AI Scientist & AI for Science
         label: AI for Science
-        link: https://omni-scientist.github.io/
+        link: https://science-agi.github.io/
         description: "AI Scientist and AI-for-Science systems that integrate multimodal understanding, reasoning, experimentation, and discovery across disciplines including bioinformatics, chemistry, materials science, and beyond."
         media:
           type: image
