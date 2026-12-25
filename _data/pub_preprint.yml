@@ -1,4 +1,49 @@
 
+- title: "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2612.41457
+    code: https://scene-graph.github.io/survey/
+
+- title: "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: You Qin, Bobo Li, Roger Zimmermann, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2612.41453
+    code: https://github.com/OmniJev/StreamFork
+
+- title: "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2612.37753
+    code: https://github.com/UniVA-Verse/Univa-Skill
+
+- title: "Omni-Agent: Harnessing Agents for Any Modality"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: <strong>Hao Fei</strong>, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu
+  link:
+    paper: https://arxiv.org/abs/2612.35524
+    code: https://omni-verses.github.io/Omni-Agent/
+
+- title: "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu Bryan Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, <strong>Hao Fei</strong>
+  link:
+    paper: https://arxiv.org/abs/2612.31362
+    code: https://spatial-agi.github.io/
+
 - title: "What Do Foundation Models Know About Physics?"
   venue:
     name: arXiv

@@ -1,4 +1,21 @@
 
+- date: 24 Dec 2026
+  headline: "We are releasing a new survey, [**Rethinking Scene Graphs in the Foundation Model Era**](https://scene-graph.github.io/survey/), which examines when an explicit scene graph is still worth building, from visual relations to **world-state abstractions**. Check the [**Project Page**](https://scene-graph.github.io/survey/), [**Paper**](https://arxiv.org/abs/2612.41457) and [**Repo**](https://github.com/scene-graph/Awesome-Scene-Graph-Generation)!"
+  photo: "<img src='https://scene-graph.github.io/assets/works/survey.webp' class='img-responsive' style='max-width: 800px' />"
+
+- date: 24 Dec 2026
+  headline: "We are excited to introduce [**StreamFork**](https://github.com/OmniJev/StreamFork), a dual-system framework for **ultra-fast parallel streaming video reasoning**, where a lightweight monitor serves many concurrent requests on one shared stream and calls the responder only when needed. Check the [**Paper**](https://arxiv.org/abs/2612.41453) and [**Repo**](https://github.com/OmniJev/StreamFork)."
+
+- date: 22 Dec 2026
+  headline: "We are excited to release [**UniVA-Skill**](https://univa-verse.github.io/Univa-Skill/), an open-source **full-stack agent harness for video production automation**, with 99 Skills and seven Pipelines over 33 media tools. 🚀 Skills and codes are publicly available! [**Project Page**](https://univa-verse.github.io/Univa-Skill/), [**Paper**](https://arxiv.org/abs/2612.37753), [**Code**](https://github.com/UniVA-Verse/Univa-Skill)"
+
+- date: 21 Dec 2026
+  headline: "We are excited to release [**Omni-Agent**](https://omni-verses.github.io/Omni-Agent/), an open-source agent harness that lets any LLM **perceive, understand and reason over arbitrary modalities** without training. 🚀 Codes and benchmark are publicly available! [**Project Page**](https://omni-verses.github.io/Omni-Agent/), [**Paper**](https://arxiv.org/abs/2612.35524), [**Code**](https://github.com/Omni-Verses/Omni-Agent)"
+
+- date: 18 Dec 2026
+  headline: "We are releasing the [**Spatial Intelligence**](https://spatial-agi.github.io/) handbook, a 662-page systematic overview covering the **foundations, architectures, methodologies, applications and challenges** of spatial intelligence. Check the [**Project Page**](https://spatial-agi.github.io/), [**Paper**](https://arxiv.org/abs/2612.31362) and [**Repo**](https://github.com/spatial-agi/awesome-spatial-intelligence)!"
+  photo: "<img src='https://raw.githubusercontent.com/spatial-agi/awesome-spatial-intelligence/main/assets/cover.jpg' class='img-responsive' style='max-width: 600px' />"
+
 - date: 4 Nov 2026
   headline: "We are excited to introduce [**Cognitive Symbionts**](https://cognitive-symbiont.github.io/), a perspective paper on **AI-Augmented Human Intelligence (AHI)**: alongside embodied robots, the era of Physical AI holds a second kind of intelligent individual, the person augmented by AI. 🎬 Check out our [**PR Video**](https://www.youtube.com/watch?v=OBQF9SN7S3E)! [**Project Page**](https://cognitive-symbiont.github.io/), [**Paper**](https://arxiv.org/abs/2611.05376)"
 
