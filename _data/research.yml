@@ -188,8 +188,8 @@ directions:
             link: https://scene-graph.github.io/SG4SI-WACV26/
             note: "A focal workshop of Scene Graph for Structured Intelligence."
           - name: Scene Graph Survey
-            link: https://github.com/ChocoWu/Awesome-Scene-Graph-Generation
-            note: "A comprehensive review of Scene Graph for Structured Intelligence."
+            link: https://scene-graph.github.io/survey/
+            note: "A survey rethinking scene graphs in the foundation model era, from visual relations to world-state abstractions."
       - title: Unified Multimodal Information Extraction
         label: Information Extraction
         link: https://uni-ie.github.io
