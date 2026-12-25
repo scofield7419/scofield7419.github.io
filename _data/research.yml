@@ -66,8 +66,8 @@ directions:
             link: https://github.com/Omni-Verses/Omni-IO-Skill
             note: "A plug-and-play skill set and MCP runtime for understanding, creating, and coordinating images, video, audio, documents, 3D assets, code, and web content."
           - name: "Omni-Agent"
-            link: https://omni-verses.github.io/#agents
-            note: "An agent with open senses that connects to arbitrary signals, files, streams, and devices, and perceives them continuously (in progress)."
+            link: https://omni-verses.github.io/Omni-Agent/
+            note: "An open-source agent harness that lets any LLM perceive, understand, and reason over arbitrary modalities without training."
           - name: "Awesome Omni"
             link: https://github.com/Omni-Verses/awesome-omni
             note: "A curated collection of omni-modal papers, datasets, benchmarks, and tools (coming soon)."
