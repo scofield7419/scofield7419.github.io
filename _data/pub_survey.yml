@@ -1,4 +1,24 @@
 
+- title: "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna, <strong>Hao Fei<sup>*</sup></strong>
+  link:
+    paper: https://arxiv.org/abs/2612.41457
+    code: https://scene-graph.github.io/survey/
+
+
+- title: "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges"
+  venue:
+    name: arXiv
+  year: 2026
+  authors: Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li, Jingkang Yang, Shulin Tian, Daoan Zhang, Yanguang Zhao, Xuan Ju, Haoyu Zhao, Yuchen Zhou, Xiangtai Li, Zhedong Zheng, Joy Hsu, Xin Kong, Ruining Li, Cheng Zhang, Chengzu Li, Jiafei Duan, Yu Bryan Zhou, Kenneth Li, Chuanxia Zheng, Lei Cui, Furu Wei, Elisa Ricci, Nanyun Peng, Paul Pu Liang, Ziwei Liu, Heng Ji, Steven K. Feiner, Kai-Wei Chang, Jianfei Cai, Jiebo Luo, Yong Jae Lee, Nicu Sebe, Andrew J. Davison, Ming-Hsuan Yang, <strong>Hao Fei<sup>*</sup></strong>
+  link:
+    paper: https://arxiv.org/abs/2612.31362
+    code: https://spatial-agi.github.io/
+
+
 - title: "Reading, Writing, Sharing, and Interacting with the World through Video: A Survey Toward Unified Video World Models"
   venue:
     name: arXiv
