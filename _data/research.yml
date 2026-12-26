@@ -202,6 +202,9 @@ directions:
           - name: LasUIE
             link: https://haofei.vip/LasUIE-page/
             note: "Latent structure-aware universal IE improves entity, relation, and event extraction via unified generative modeling."
+          - name: W²NER
+            link: https://github.com/ljynlp/W2NER
+            note: "Unify flat, nested, and discontinuous NER as word-word relation classification on a 2D word-pair grid."
           - name: SpeechEE
             link: https://speechee.github.io/
             note: "Speech-native event extraction benchmark with end-to-end model operating directly on audio."
