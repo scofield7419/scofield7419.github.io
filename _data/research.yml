@@ -205,6 +205,9 @@ directions:
           - name: W²NER
             link: https://github.com/ljynlp/W2NER
             note: "Unify flat, nested, and discontinuous NER as word-word relation classification on a 2D word-pair grid."
+          - name: MUIE
+            link: https://haofei.vip/MUIE/
+            note: "Grounded multimodal universal IE that extracts entities, relations, and events from any combination of text, image, audio, and video."
           - name: SpeechEE
             link: https://speechee.github.io/
             note: "Speech-native event extraction benchmark with end-to-end model operating directly on audio."
